@@ -1,6 +1,18 @@
-> **Note:** This repository was migrated from my old GitHub account and may need adjustment (e.g. credentials, secrets, variables, CI/CD settings, hardcoded paths or endpoints) before it can be used.
+# AWS EKS Security Remediation Take-Home Test (Terraform)
 
-# aws-eks-remediation-case
+My solution to a **DevOps take-home test on AWS EKS security remediation**. The Terraform code builds an **Amazon EKS cluster and fixes common security and compliance findings**: KMS envelope encryption for Kubernetes Secrets, control plane logging to CloudWatch, and security groups that allow only TCP 443.
+
+This is a separate exercise from [terraform-aws-eks-learn](https://github.com/reynaldiekoz98/terraform-aws-eks-learn), which is a general EKS learning module.
+
+**Keywords:** aws eks, terraform, kubernetes security, compliance, kms, cloudwatch
+
+## Compliance checks covered
+- Security groups allow incoming traffic only on TCP port 443
+- Envelope encryption for Kubernetes Secrets with Amazon KMS
+- EKS control plane logging enabled
+- Current Kubernetes version
+- EKS configuration changes monitored
+
 Experimental eks aws terraform things with some use cases
 
 ## Usage
@@ -86,9 +98,6 @@ MIT Licensed. See LICENSE for full details.
 
 Thank you!
 
+---
 
-
-
-
-
-
+> **Note:** This repository was migrated from an older GitHub account. Review credentials, secrets, variables, CI/CD settings, hardcoded paths and endpoints before using it.
